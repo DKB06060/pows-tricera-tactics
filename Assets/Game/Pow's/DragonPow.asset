@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d71e43f41650f54496af65809a544b2, type: 3}
+  m_Name: DragonPow
+  m_EditorClassIdentifier: Assembly-CSharp::PowBase
+  name: Dragon Pow
+  description: The rarest form of Pow in the region. These are often theorised to
+    be the ancestor of all Pow's, with other variants diversifying to fit the ever-changing
+    climates and environments.
+  frontSprite: {fileID: 21300000, guid: 037ceda9c6ba4ed45ac880221f858aa3, type: 3}
+  backSprite: {fileID: 21300000, guid: 61ca4428cb9973244b6a58755bcb77b1, type: 3}
+  type: 9
+  maxHp: 30
+  attack: 56
+  defence: 35
+  speed: 56
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 388b215c30e38a14cb46cb236d97ce04, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: c6ec15061f6de264bad62ccb3d1dee1b, type: 2}
+    level: 3

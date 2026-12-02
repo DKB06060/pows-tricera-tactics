@@ -1,0 +1,4 @@
+repository "Tricera-Tactics/Tricera-Tactics@5773538026879@cloud"
+  path "/"
+    br "/main"
+    co "/main"

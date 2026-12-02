@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d71e43f41650f54496af65809a544b2, type: 3}
+  m_Name: IcePow
+  m_EditorClassIdentifier: Assembly-CSharp::PowBase
+  name: Ice Pow
+  description: This Pow lives on mountain tops, the coldest areas of the region.
+    They get along well with Ground Pows, and can be seen helping to wash off the
+    mud that forms on them. Their icy powers are often employed by Rangers in the
+    summer to help cool off.
+  frontSprite: {fileID: 21300000, guid: 3196d836a9ecd774bb0a54a900292e88, type: 3}
+  backSprite: {fileID: 21300000, guid: 02a1c8adb1158a548a97f7791cb791ca, type: 3}
+  type: 6
+  maxHp: 30
+  attack: 56
+  defence: 35
+  speed: 56
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 388b215c30e38a14cb46cb236d97ce04, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: be821b8512acd4141b3f1749ae369cb5, type: 2}
+    level: 3

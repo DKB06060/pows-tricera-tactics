@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d71e43f41650f54496af65809a544b2, type: 3}
+  m_Name: ElectricPow
+  m_EditorClassIdentifier: Assembly-CSharp::PowBase
+  name: Electric Pow
+  description: This variant of Pow came around a few hundred years ago, it is credited
+    for being the inspiration for the discovery of electricity. They can often be
+    found near electrical infrastructure as they feed off of the energy.
+  frontSprite: {fileID: 21300000, guid: 6de8a485f5c70684384f01d48b91dc57, type: 3}
+  backSprite: {fileID: 21300000, guid: 28367a592fedcfa4984ed2d70a1f81bb, type: 3}
+  type: 4
+  maxHp: 30
+  attack: 56
+  defence: 35
+  speed: 56
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 388b215c30e38a14cb46cb236d97ce04, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: 4849d00487307854b82c1a68ccabc50e, type: 2}
+    level: 3

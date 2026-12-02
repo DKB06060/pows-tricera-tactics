@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d71e43f41650f54496af65809a544b2, type: 3}
+  m_Name: Fire Pow
+  m_EditorClassIdentifier: Assembly-CSharp::PowBase
+  name: Fire Pow
+  description: This form of Pow can be a difficult one to train as they have a rather
+    fiery temper. It takes a really special Ranger to work with a Fire Pow. They
+    live in caves to be closer to the earth's core.
+  frontSprite: {fileID: 21300000, guid: 56f9b9f39fe8f634c8dd44e47704c1c6, type: 3}
+  backSprite: {fileID: 21300000, guid: b3beb31a56e2bd641a59edf780282a07, type: 3}
+  type: 2
+  maxHp: 30
+  attack: 56
+  defence: 35
+  speed: 56
+  learnableMoves:
+  - moveBase: {fileID: 11400000, guid: 388b215c30e38a14cb46cb236d97ce04, type: 2}
+    level: 1
+  - moveBase: {fileID: 11400000, guid: 9afa63dd3661f57469f638b8a06825aa, type: 2}
+    level: 3
